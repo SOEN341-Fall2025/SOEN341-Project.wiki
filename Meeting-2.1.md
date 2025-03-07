@@ -1,4 +1,5 @@
-Duration: 1h30 min
+Duration: 1h30 min 
+On February 21
 
 
 Done:
