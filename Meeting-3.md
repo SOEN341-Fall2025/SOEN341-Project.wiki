@@ -1,4 +1,4 @@
-From 6h30 to 7h30
+From 6h30 to 7h30, February 26:
 
 -Went over front end issues
 
