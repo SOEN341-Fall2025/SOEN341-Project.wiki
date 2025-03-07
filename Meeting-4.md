@@ -1,4 +1,4 @@
-From 8h30 pm to 9h30 pm:
+From 8h30 pm to 9h30 pm, 5th March:
 
 -We went over the front end of the Dms section
 
